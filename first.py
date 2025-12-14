@@ -1,13 +1,7 @@
-# Version 2: Pythonic using Built-in Methods
-
-char = input("Enter a single character: ")
-
-if char.isupper():
-    print("Uppercase")
-elif char.islower():
-    print("Lowercase")
-elif char.isdigit():
-    print("Digit")
+x=int(input("Enter 1st side:"))
+y=int(input("Enter 2nd side:"))
+z=int(input("Enter 3rd side:"))
+if x+y>z:
+    print("It forms a traingle")
 else:
-    print("Special Character")
-    
+    print("It doesn't forms a traingle")
